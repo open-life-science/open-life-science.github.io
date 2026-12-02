@@ -22,23 +22,25 @@ Personal donations come from mentors, experts and other contributors of OLS who 
 Funder | Amount | Duration  | Date of Award | Purpose | Proposal
 ---|---|---|---|---|---
 {% for f in site.data.funding -%}
-[{{ organizations[f.funder].name }}]({{ organizations[f.funder].site }}) | {{ f.amount }} {{ f.currency }} | {{ f.duration }} | {{ f.date_award }} | {{ f.purpose }}  | {% if f.proposal %}[Proposal]({{ f.proposal }}){% endif %}
+[{{ organizations[f.funder].name }}]({{ organizations[f.funder].website }}) | {{ f.amount }} {{ f.currency }} | {{ f.duration }} | {{ f.date_award }} | {{ f.purpose }}  | {% if f.proposal %}[Proposal]({{ f.proposal }}){% endif %}
 {% endfor %}
 
 ## Funders
 
-This program has been funded by the following funding organisations!
+OLS has been funded by the following organisations!
 
 <div class="entities">
-{% for f in site.data.funding %}
-    {% assign entity = organizations[f.funder] %}
+{% assign funder_ids = site.data.funding | map: "funder" | uniq %}
+{% for id in funder_ids %}
+    {% assign entity = organizations[id] %}
     {% include _includes/external-entities.html entity=entity type='funder' %}
 {% endfor %}
 </div>
 
 # Supporters
 
-This program is made possible thanks to our supporters!
+OLS initiatives have been made possible thanks to our supporters!
+
 
 <div class="entities">
 {% for p in site.data.community.sponsors %}
@@ -49,3 +51,5 @@ This program is made possible thanks to our supporters!
 </div>
 
 ## How to become a supporter?
+
+Please contact us at team@we-are-ols.org!
