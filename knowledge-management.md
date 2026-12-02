@@ -93,7 +93,7 @@ OLS is supported by several organizations as [funders]({% link funders.md %}#fun
     - `website`
     - `logo`
 
-        It can be either an URL to an image or the path to the logo added in `images/organizations` folder
+        Add the logo file to the `images/organizations` folder and use its path, e.g. `/images/organizations/elixir.png`. Do not link to an image hosted on another website, as the logo disappears if that image is moved or removed
 
     - `description`
     - `country`
