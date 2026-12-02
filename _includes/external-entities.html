@@ -2,7 +2,7 @@
     <div class="card-image">
       <figure class="image is-3by1">
         {% if entity.logo %}
-        <img class="entity-logo" src="{{ entity.logo }}" alt="Logo of {{ entity.name }}"/>
+        <img class="entity-logo" src="{{ entity.logo | relative_url }}" alt="Logo of {{ entity.name }}"/>
         {% endif %}
       </figure>
     </div>
