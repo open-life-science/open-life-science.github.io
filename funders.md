@@ -11,19 +11,9 @@ photos:
 
 {% assign organizations = site.data.organizations %}
 
-OLS is supported through a mix of philantropic support, personal donations, grant funding, and partnerships with institutions.
+OLS is supported through a mix of philanthropic support, personal donations, grant funding, and partnerships with institutions. Personal donations come from mentors, experts and other contributors of OLS who chose to donate the honoraria for their work to our general funds, as well as from fundraising campaigns, e.g. during cohort graduations.
 
 # Funding
-
-In the table below, we list our funding from philantropies, grants, and institutional patrnerships.
-
-Personal donations come from mentors, experts and other contributors of OLS who chose to donate the honoraria for their work to our general funds, as well as fundraising campaigns, e.g. during cohort graduations.
-
-Funder | Amount | Duration  | Date of Award | Purpose | Proposal
----|---|---|---|---|---
-{% for f in site.data.funding -%}
-[{{ organizations[f.funder].name }}]({{ organizations[f.funder].website }}) | {{ f.amount }} {{ f.currency }} | {{ f.duration }} | {{ f.date_award }} | {{ f.purpose }}  | {% if f.proposal %}[Proposal]({{ f.proposal }}){% endif %}
-{% endfor %}
 
 ## Funders
 
@@ -36,6 +26,16 @@ OLS has been funded by the following organisations!
     {% include _includes/external-entities.html entity=entity type='funder' %}
 {% endfor %}
 </div>
+
+## Funding details
+
+In the table below, we list our funding from philanthropies, grants, and institutional partnerships.
+
+Funder | Amount | Duration  | Date of Award | Purpose | Proposal
+---|---|---|---|---|---
+{% for f in site.data.funding -%}
+[{{ organizations[f.funder].name }}]({{ organizations[f.funder].website }}) | {{ f.amount }} {{ f.currency }} | {{ f.duration }} | {{ f.date_award }} | {{ f.purpose }}  | {% if f.proposal %}[Proposal]({{ f.proposal }}){% endif %}
+{% endfor %}
 
 # Supporters
 
