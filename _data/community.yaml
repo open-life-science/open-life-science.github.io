@@ -134,12 +134,6 @@ fiscal_communities:
     details: |
       A cooperative of Research Community Managers dedicated to creating equitable, resilient and collaborative research. [RCM Coop Website](https://www.rcmcooperative.com/)
     logo: https://www.rcmcooperative.com/assets/img/logo-black-square.png
--
-    organization: "Open Science Retreat"
-    name: "Open Science Retreat"
-    details: |
-       Open Science Retreats are gatherings dedicated to promoting transparency, collaboration, and innovation in research, which offer participants an opportunity to collaborate to create systemic change, engage in career mentorship, and to mentally reset in a natural setting over the course of a multi-day residential unconference. [Open Science Retreat Global](https://open.science-retreat.org/)
-    logo: /images/OSR-Global_Logo.jpg
 
 incubator_fellows:
 -
@@ -156,3 +150,9 @@ former_FSCs_IFs:
     details: |
        <a href="https://github.com/EllaKaye/">Ella Kaye</a> was an OLS Incubator Fellow working with OLS for short-term fiscal sponsorship for <a href="https://rainbowr.org/">rainbowR</a>. rainbowR's mission is to connect, support and promote LGBTQ+ people in the R community and to spread awareness of LGBTQ+ issues through data-driven activism.
     logo: https://rainbowr.org/images/rainbowr-hex.svg
+-
+    organization: "Open Science Retreat"
+    name: "Open Science Retreat"
+    details: |
+       OLS was the fiscal sponsor for the 2026 Open Science Retreat. Open Science Retreats are gatherings dedicated to promoting transparency, collaboration, and innovation in research, which offer participants an opportunity to collaborate to create systemic change, engage in career mentorship, and to mentally reset in a natural setting over the course of a multi-day residential unconference. [Open Science Retreat Global](https://open.science-retreat.org/)
+    logo: /images/OSR-Global_Logo.jpg
