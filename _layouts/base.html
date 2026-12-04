@@ -8,7 +8,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="google-site-verification" content="1dAqFck3BIBxCx-EyBbHy1HkoFnptYfP04TgKOJiYO8" />
         <title>{{ page.title }} | {{ site.title }}</title>
-        {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
+        {% include _includes/social-metadata.html %}
         <link href="{{ site.baseurl }}/css/custom.css" rel="stylesheet" type="text/css">
         <link rel="icon" type="image/x-icon" href="{% link images/logo/ols-transparent-bg.ico %}">
         <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">

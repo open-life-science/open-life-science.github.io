@@ -6,7 +6,7 @@ authors:
 - emmyft
 - malvikasharan
 - yochannah
-image: ../images/2022-02-18-for-hire.jpg
+image: /images/2022-02-18-for-hire.jpg
 photos:
   name: Photo by Clem Onojeghuo on Unsplash
   url: https://unsplash.com/@clemono
