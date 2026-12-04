@@ -3,7 +3,7 @@ layout: post
 title: Open Science should not be a hobby
 authors:
 - estherplomp
-image: ../images/2022-05-13-os-hobby-blog.jpg
+image: /images/2022-05-13-os-hobby-blog.jpg
 photos:
   name: Illustration by Esther Plomp
   url: https://estherplomp.github.io

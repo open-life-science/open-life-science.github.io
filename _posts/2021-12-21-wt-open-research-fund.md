@@ -6,7 +6,7 @@ authors:
 - emmyft
 - malvikasharan
 - yochannah
-image: ../images/2021-12-21-wt-open-research-fund-header.png
+image: /images/2021-12-21-wt-open-research-fund-header.png
 photos:
   name: Photo by Elena Koycheva on Unsplash
   url: https://unsplash.com/@lenneek

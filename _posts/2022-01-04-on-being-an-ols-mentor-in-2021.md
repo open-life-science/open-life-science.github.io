@@ -3,7 +3,7 @@ layout: post
 title: On being an Open Life Science programme mentor in 2021
 authors:
 - estherplomp
-image: ../images/2022-01-04-esthers-mentoring-blog-illustration.jpg
+image: /images/2022-01-04-esthers-mentoring-blog-illustration.jpg
 photos:
   name: Illustration by Esther Plomp
   url: https://estherplomp.github.io

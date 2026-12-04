@@ -6,7 +6,7 @@ authors:
 - emmyft
 - malvikasharan
 - yochannah
-image: ../images/2022-01-27-ols-czi-funding.jpg
+image: /images/2022-01-27-ols-czi-funding.jpg
 photos:
   name: Photo by Julian Hochgesang on Unsplash
   url: https://unsplash.com/@julianhochgesang
