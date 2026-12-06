@@ -1,14 +1,13 @@
 ---
 layout: post
-title: 'Wrapping up OLS's Open Science "star nursery" programme Nebula'
-excerpt: 'Throughout six cohorts, we trained 248 people in the principles of Open Science.'
+title: 'Wrapping up our Open Science star nursery programme Nebula'
 authors:
-  - graciellehigino
+- graciellehigino
 image: https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=3546&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
 photos:
-  name: elliottengelmann
+  name: Elliott Engelmann
   license: Unsplash License
-  url: https://unsplash.com/@elliottengelmann
+  url: https://unsplash.com/photos/silhouette-of-mountain-DjlKxYFJlTc
 ---
 
 ## Moon joy
