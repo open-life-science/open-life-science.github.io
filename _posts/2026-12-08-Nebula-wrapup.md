@@ -1,9 +1,9 @@
 ---
 layout: post
 title: 'Wrapping up OLS's Open Science "star nursery" programme Nebula'
-excerpt: 'Throughout four cohorts, we trained 138 people in the principles of Open Science.'
+excerpt: 'Throughout six cohorts, we trained 248 people in the principles of Open Science.'
 authors:
-- graciellehigino
+  - graciellehigino
 image: https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=3546&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
 photos:
   name: elliottengelmann
