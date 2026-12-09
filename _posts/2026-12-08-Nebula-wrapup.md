@@ -57,7 +57,7 @@ At OLS, we are always revisiting our assumptions to check that we are doing the 
 
 <div class="columns is-mobile is-centered">
   <div class="column is-half">
-     <img alt="Cute drawing of an astronaut cat gifted to us by one of the cohort participants. Gomes de Sousa, A. L. (2026). Rocat [Graphic]. Zenodo. https://doi.org/10.5281/zenodo.21460292" src={% link images/2026-12-08-Nebula-wrapup-rocat.png %}">
+     <img alt="Cute drawing of an astronaut cat gifted to us by one of the cohort participants. Gomes de Sousa, A. L. (2026). Rocat [Graphic]. Zenodo. https://doi.org/10.5281/zenodo.21460292" src="{% link images/2026-12-08-Nebula-wrapup-rocat.png %}">
   </div>
 </div>
 
