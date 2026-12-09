@@ -121,6 +121,10 @@ sponsors:
     organization: university-manchester
     details: |
       The University of Manchester was Yo's EngD research affiliation.
+  -
+    organization: vu-amsterdam
+    details: |
+      Vrije Universiteit Amsterdam sponsored speaker honoraria for Open Science sessions in OLS-8.
 fiscal_communities:
 -
     organization: RSE-AUNZ
