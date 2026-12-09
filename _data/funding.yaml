@@ -64,5 +64,48 @@
   date_award: Aug 2022
   purpose: Community leadership and management for Catalyst
   proposal: https://zenodo.org/record/7025288
+- funder: alliance-canada
+  amount: 239640
+  currency: CAD
+  duration: 7 months
+  date_award: Jun 2024
+  purpose: Open Seeds training and mentoring for fellows of the DRI EDIA Champions Pilot Program (OLS-9 DRI EDIA track)
+- funder: oscars
+  amount: 99868.84
+  currency: EUR
+  duration: 24 months
+  date_award: Jan 2025
+  purpose: "OSPARK: training in marketing and communication skills for the open science community"
+  proposal: https://doi.org/10.5281/zenodo.15148315
+- funder: czi
+  amount: 1000000
+  currency: USD
+  duration: 2 years
+  date_award: Dec 2025
+  purpose: "Seeds to Systems: cohort-based training and mentoring to help established open research projects and communities navigate the research funding landscape, along with fiscal hosting infrastructure"
+  proposal: https://doi.org/10.5281/zenodo.15729808
+- funder: discourse
+  amount: 4534.96
+  currency: GBP
+  duration: Jan 2026 - Jul 2026
+  purpose: Cohort-based Open Leadership training and mentoring for Institute for Research Software (formerly the Software Sustainability Institute) Fellows
+  proposal: https://discourse-network.github.io/projects/1-37-open-leadership/
+- funder: discourse
+  amount: 1998.99
+  currency: GBP
+  duration: Mar 2026 - Mar 2027
+  purpose: Ally Skills and leadership training as part of Peer Ladder, a peer-mentoring initiative that empowers underrepresented digital Research Technical Professionals (dRTPs)
+  proposal: https://discourse-network.github.io/projects/1-13-peerladder/
+- funder: discourse
+  amount: "7346.60"
+  currency: GBP
+  duration: Oct 2026 - Jul 2027
+  purpose: Evaluation and further delivery of cohort-based Open Leadership training and mentoring for Institute for Research Software (formerly the Software Sustainability Institute) Fellows
+  proposal: https://discourse-network.github.io/projects/2-54-embedding-and-expanding%20-open-leadership/
+- funder: ssi
+  amount: 7650
+  currency: GBP
+  duration: 15 months
+  purpose: Consultancy and training services to support their Mentorship Programme
   
   

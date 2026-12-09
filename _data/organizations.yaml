@@ -1,4 +1,12 @@
 ---
+alliance-canada:
+    name: Digital Research Alliance of Canada
+    website: https://alliancecan.ca/en
+    logo: /images/organizations/alliance-canada.svg
+    description: |
+      The Digital Research Alliance of Canada is a national not-for-profit membership-based organization
+      that helps advance a researcher-focused, sustainable digital research infrastructure (DRI) ecosystem in Canada.
+    country: Canada
 backofen-lab:
     name: Backofen Lab
     website: http://www.bioinf.uni-freiburg.de/
@@ -35,6 +43,14 @@ denbi:
     description: |
       The German Network for Bioinformatics Infrastructure
     country: Germany
+discourse:
+    name: DisCouRSE
+    website: https://discourse-network.github.io/
+    logo: /images/organizations/discourse.svg
+    description: |
+      DisCouRSE is a UKRI-funded Network+ project that encourages and supports the development of leaders
+      across all digital Research Technical Professional (dRTP) roles.
+    country: United Kingdom
 elixir:
     name: ELIXIR
     website: https://elixir-europe.org
@@ -65,12 +81,23 @@ learning-circle:
 nasa:
     name: NASA
     website: https://www.nasa.gov/
+    description: |
+      The National Aeronautics and Space Administration (NASA) is the United States government agency
+      responsible for the civil space program and for aeronautics and space research.
     country: United States
 mozilla:
     name: Mozilla Open Leaders
     website: https://foundation.mozilla.org
     logo: /images/organizations/mozilla.jpg
     country: Global
+oscars:
+    name: OSCARS
+    website: https://oscars-project.eu/
+    logo: /images/organizations/oscars.svg
+    description: |
+      OSCARS (Open Science Clusters' Action for Research and Society) is a four-year Horizon Europe project
+      that fosters the uptake of Open Science in Europe through interdisciplinary FAIR data services and working practices.
+    country: Europe
 ssi:
     name: Institute for Research Software
     website: https://www.software.ac.uk
@@ -106,6 +133,11 @@ university-manchester:
     website: https://www.manchester.ac.uk/
     logo: /images/organizations/university-manchester.png
     country: United Kingdom
+vu-amsterdam:
+    name: Vrije Universiteit Amsterdam
+    website: https://vu.nl/en
+    logo: /images/organizations/vu-amsterdam.svg
+    country: Netherlands
 wellcome:
     name: Wellcome Trust
     website: https://wellcome.org/
