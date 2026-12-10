@@ -1,0 +1,35 @@
+{%- comment -%}
+Link-preview tags for social media platforms such as Slack and Discord.
+These platforms need absolute URLs, and site.url ends in a slash: split/join drops
+it, because absolute_url would give https://we-are-ols.org//posts/.
+Once url in _config.yml loses its trailing slash, use absolute_url instead.
+{%- endcomment -%}
+{%- assign origin = site.url | split: '/' | join: '/' -%}
+
+{%- assign description = page.description | default: page.excerpt | markdownify | strip_html | normalize_whitespace -%}
+{%- comment -%} An excerpt holding only an image has no text left once tags are stripped. {%- endcomment -%}
+{%- if description == '' and page.layout == 'post' -%}
+  {%- assign description = page.content | strip_html | normalize_whitespace -%}
+{%- endif -%}
+{%- assign description = description | truncate: 200 | escape_once -%}
+
+{%- if page.image -%}
+  {%- if page.image contains '://' -%}
+    {%- assign image = page.image -%}
+  {%- else -%}
+    {%- assign image = page.image | relative_url | prepend: origin -%}
+  {%- endif -%}
+{%- endif -%}
+
+{%- if description != '' %}
+        <meta name="description" content="{{ description }}">
+        <meta property="og:description" content="{{ description }}">
+{%- endif %}
+        <meta property="og:title" content="{{ page.title | default: site.title | escape_once }}">
+        <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+        <meta property="og:url" content="{{ page.url | relative_url | prepend: origin }}">
+        <meta property="og:site_name" content="{{ site.title | escape_once }}">
+{%- if image %}
+        <meta property="og:image" content="{{ image | escape_once }}">
+        <meta name="twitter:card" content="summary_large_image">
+{%- endif %}
