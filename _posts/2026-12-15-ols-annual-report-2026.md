@@ -131,6 +131,24 @@ None of this would be possible without the people around OLS. Our thanks go to:
 - **Our fiscally sponsored communities, Incubation Fellows and partners:** RCM Co-op, RSE AUNZ, Digital Research Academy, rainbowR, RSE Asia Association.  
 - **Our departing team members**: Camille Gonzalez left us this year after providing us with great administrative support for several years. We’d also like to thank Justyna Nowak for working with us from February to April and exploring different business opportunities.
 
+### What our community has to say
+
+What they are thankful for...
+
+> I have had the pleasure of meeting so many OLS community members in person this year, and it has been wonderful connecting, sharing laughter and exchanging knowledge. OLS is such a special community, and I am grateful to have been part of it for over five years.
+
+> It really warms my heart how engaged this community is! It was not rare the moments that I felt that I belong here. I am grateful for all the work that OLS puts up to keep this engine running, to make sure that everyone is included, and to prioritise people.
+
+> It's nice to know you all have my back even when life is tough. <3 thanks all. 
+
+What they are looking forward to in our community next year:
+
+> More funding, bigger ideas, and the resources to make things happen.
+
+> I hope we get more cohort trainings next year! They are really fun!
+
+> Here's for a year of unity, pride, and inclusion.
+
 ## Looking ahead to 2027
 
 2027 will bring new exciting opportunities for us and the wider community. We’ll announce more details early in the year, so keep an eye out for that. What we can tell you about already is
@@ -138,6 +156,7 @@ None of this would be possible without the people around OLS. Our thanks go to:
 - Seeds to Systems graduations will happen in February and we’re super excited to wrap up our first cohort, reflect and see what future iterations might look like.  
 - That we will continue our work with the Institute for Research Software supporting the Mentoring Programme for their Fellows and exploring cohort training opportunities further.  
 - That we have plenty of ideas to support our FSCs more.
+
 
 ## Stay in touch
 
