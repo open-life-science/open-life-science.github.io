@@ -106,4 +106,9 @@ Across six cohorts, 248 participants, 14 experts and facilitators came together 
 
 # Public Nebula report
 
-<!--- add a frame to embed report here once it's up on Zenodo --->
+
+<div class="columns is-mobile is-centered">
+  <div class="column is-half" markdown="1">
+    <iframe style="border:1px #FFFFFF none" src="https://doi.org/10.5281/zenodo.25105113" title="iFrame" width="100%" height="600px" scrolling="no" frameborder="no" allow="fullscreen"></iframe>
+  </div>
+</div>
