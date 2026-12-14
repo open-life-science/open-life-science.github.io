@@ -97,14 +97,14 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 **Next year:** OSPARK is wrapping up, so we’ll be trying to get our research published!
 
+<div class="columns is-centered is-variable is-6">
+<div class="column is-8 is-offset-2" markdown="1">
+
 ## Open Incubator and Fiscal Sponsorship: supporting communities in the UK, Asia-Australia, Latin America and Africa
 
 *Ongoing communities and short-term support made our fiscal sponsorship programme shine this year!*
 
 *By Laura Carter, Fiscally Sponsored Community Manager*
-
-<div class="columns is-variable is-6">
-<div class="column is-5" markdown="1">
 
 **What you worked on this year**: In 2026 we supported ongoing communities of research community managers and software engineers ([RCM Co-op](https://www.rcmcooperative.com/) and [RSE AUNZ](https://rse-aunz.org/)), but we have also expanded to welcome Incubation Fellows who are building open research communities. [You can read more about their stories in our webpage]({% link fiscal-hosting/index.md %})!
 
@@ -118,10 +118,10 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 </div>
 
-<div class="column" markdown="1">
-![A tan-and-white goat peers through a wire fence in a grassy farm enclosure.]({% link images/2026-12-15-ols-annual-report-2026-goat.jpg %})  
+<div class="column is-2" markdown="1">
+![A tan-and-white goat peers through a wire fence in a grassy farm enclosure.]({% link images/2026-12-15-ols-annual-report-2026-goat.jpg %}){: style="width: 40%;"}  
 *Dr. Goat being friendly. Credit: Gracielle Higino, 2026*
-  
+
 </div>
 </div>
 
