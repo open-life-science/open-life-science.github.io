@@ -35,11 +35,11 @@ This year, we wanted the people doing the work to tell the story. Below, each me
 | Open Incubator | [RCM Co-op](https://www.rcmcooperative.com/), [RSE AUNZ](https://rse-aunz.org/), [rainbowR](https://rainbowr.org/), Jyoti Bhogal (incubating [RSE Asia](https://rse-asia.github.io/RSE_Asia/)), [Open Science Retreat](https://open.science-retreat.org/) |
 | The team | A growing team (including an OLS baby!) and a wonderful bunch of short term consultants to support us with additional capacity in their expert areas. |
 
-Some of the milestones along the way:
+# Our highlights
 
 ## Training and mentoring
 
-*We’re back in cohort-land! Across our programs, we trained more than 300 people in 2026\.*
+*We’re back in cohort-land! Across our programs, we trained more than 300 people in 2026.*
 
 ### Nebula, OSPARK and Seeds to Systems: refreshing our training and mentoring suite
 
@@ -47,14 +47,23 @@ Some of the milestones along the way:
 
 2026 brought a refreshing transformation to our training suite. We [concluded the Nebula program with two final cohorts and a total of 47 graduates and 71 participants only this year]({% link _posts/2026-12-08-Nebula-wrapup.md %}), which required full-time dedication from our team from March to July, and which brought a sense of success and full-circle to our team. We have also delivered [a cohort of Open Seeds in collaboration with RCM Cooperative to the Institute for Research Software’s Fellowship program]({% link _posts/2026-07-21-ssi-cohort-training.md %}). This cohort was tailored to this Fellowship program and it showed how flexible our programs can be while maintaining its core values and ideas. But the bright star of our program was the launch of [Seeds to System]({% link seeds-to-systems/index.md %}), our new training program focused on sustainability of open projects. The first cohort is still running with 57 participants from 16 countries and is scheduled to graduate in February 2027\. This is the result of one of our research streams led by the brilliant Irene Ramos and Riva Quiroga, and it starts a new chapter in our history. We have also delivered three cohorts of [OSPARK (Open Science Promotion and Advocacy for Research Knowledge) in collaboration with the Digital Research Academy, with support from the OSCARS project,](https://oscars-project.eu/projects/ospark-bootcamp-open-science-promotion-and-advocacy-research-knowledge-bootcamp) helping more than 100 trainees to develop better communication plans for their open projects. This was also a very exciting development of another research stream, wonderfully steered by Bethan Iley (more about OSPARK research below).
 
-What I'm most proud of is the coordinated effort we constantly make to improve our training, always with transparency, a lot of conversations and documentation and with the participant in mind. I’m happy that we concluded Nebula and published a report about it, and that our training suite is expanding beyond projects set up to sustainability and communication, which I feel is a very important conversation the open community must have at all times. This is also evident in OSPARK’s iterative approach, in which feedback from one Bootcamp was used to adjust the next. I think this all shows that we have achieved a level of maturity that only makes OLS stronger.  
-
+<div class="columns is-variable is-6">
+<div class="column is-5" markdown="1">
 ![Group of people in front of an old building during daytime.]({% link images/2026-12-15-ols-annual-report-2026-ospark.jpg %})  
 *Source: https://www.linkedin.com/posts/our-first-ospark-bootcamp-is-coming-to-an-ugcPost-7453409334207787008-Kpn8/*
+
+</div>
+
+<div class="column" markdown="1">
+
+What I'm most proud of is the coordinated effort we constantly make to improve our training, always with transparency, a lot of conversations and documentation and with the participant in mind. I’m happy that we concluded Nebula and published a report about it, and that our training suite is expanding beyond projects set up to sustainability and communication, which I feel is a very important conversation the open community must have at all times. This is also evident in OSPARK’s iterative approach, in which feedback from one Bootcamp was used to adjust the next. I think this all shows that we have achieved a level of maturity that only makes OLS stronger.  
 
 With this work throughout 2026 I’ve learned a lot with the whole team. Probably the most important thing was to value the history of an organization and the importance of documentation for this to be possible. At OLS we are constantly re-questioning our decisions not because we’re insecure about them, but because our social, political and technological contexts change and we need to reevaluate if what we’re doing makes sense now, just so we do not incur in errors with our community that could be preventable.
 
 For next year, I hope we will continue to build on the foundations we laid out this year, while growing with purpose with our sister organizations. We have big plans for the next few years with a lot of great collaborations and alliances being formed, and we hope to see you involved! Oh, and Sara will be back leading our training program and community engagement! We all missed her, so that’s exciting!
+
+</div>
+</div>
 
 ## Research 
 
@@ -94,6 +103,9 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 *By Laura Carter, Fiscally Sponsored Community Manager*
 
+<div class="columns is-variable is-6">
+<div class="column is-5" markdown="1">
+
 **What you worked on this year**: In 2026 we supported ongoing communities of research community managers and software engineers ([RCM Co-op](https://www.rcmcooperative.com/) and [RSE AUNZ](https://rse-aunz.org/)), but we have also expanded to welcome Incubation Fellows who are building open research communities. [You can read more about their stories in our webpage]({% link fiscal-hosting/index.md %})!
 
 **What you're proudest of**: Seeing rainbowR become its own independent organisation: looking forward to seeing more conferences and activities in future!
@@ -102,10 +114,16 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 **A moment that stuck with you:** When we made friends with a goat at OLS’s annual staff retreat. 
 
+**Next year:** I’m hoping to bring on board some more projects - for one-off events, transitioning to independent organisations, or long-running partnerships. If [that might be something you find useful]({% link open-incubator.md %}), email fsc@we-are-ols.org.
+
+</div>
+
+<div class="column" markdown="1">
 ![A tan-and-white goat peers through a wire fence in a grassy farm enclosure.]({% link images/2026-12-15-ols-annual-report-2026-goat.jpg %})  
 *Dr. Goat being friendly. Credit: Gracielle Higino, 2026*
-
-**Next year:** I’m hoping to bring on board some more projects - for one-off events, transitioning to independent organisations, or long-running partnerships. If [that might be something you find useful]({% link open-incubator.md %}), email fsc@we-are-ols.org.
+  
+</div>
+</div>
 
 ## Keeping OLS running
 
