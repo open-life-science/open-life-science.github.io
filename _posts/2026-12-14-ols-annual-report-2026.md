@@ -94,7 +94,7 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 *By Laura Carter, Fiscally Sponsored Community Manager*
 
-**What you worked on this year**: In 2026 we supported ongoing communities of research community managers and software engineers ([RCM Co-op](https://www.rcmcooperative.com/) and [RSE AUNZ](https://rse-aunz.org/)), but we have also expanded to welcome Incubation Fellows who are building open research communities. [You can read more about their stories in our blog]({% link fiscal-hosting/index.md#former-fscs-and-incubator-fellows %})!
+**What you worked on this year**: In 2026 we supported ongoing communities of research community managers and software engineers ([RCM Co-op](https://www.rcmcooperative.com/) and [RSE AUNZ](https://rse-aunz.org/)), but we have also expanded to welcome Incubation Fellows who are building open research communities. [You can read more about their stories in our webpage]({% link fiscal-hosting/index.md %})!
 
 **What you're proudest of**: Seeing rainbowR become its own independent organisation: looking forward to seeing more conferences and activities in future!
 
