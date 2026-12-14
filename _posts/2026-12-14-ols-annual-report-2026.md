@@ -1,4 +1,20 @@
-# Seeds, systems and the people in between: OLS in 2026
+---
+layout: post
+title: 'Seeds, systems and the people in between: OLS in 2026'
+authors:
+- graciellehigino
+- pherterich
+- bethaniley
+- rivaquiroga
+- lauracarter
+- iramosp
+- yochannah
+image: https://images.unsplash.com/photo-1666720089752-b51eedecf5a1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
+photos:
+  name: Manuel Bartsch
+  license: Unsplash License
+  url: https://unsplash.com/photos/a-close-up-of-some-grass-5KHWY1ma0Es
+---
 
 2026 was a busy year for OLS with many of our projects being in their final months and the team figuring out what we want to sustain in the future.
 
@@ -29,7 +45,7 @@ Some of the milestones along the way:
 
 *By Gracielle Higino, Senior Resident Fellow*
 
-2026 brought a refreshing transformation to our training suite. We [concluded the Nebula program with two final cohorts and a total of 47 graduates and 71 participants only this year]({% posts/2026-12-08-Nebula-wrapup.md %}), which required full-time dedication from our team from March to July, and which brought a sense of success and full-circle to our team. We have also delivered [a cohort of Open Seeds in collaboration with RCM Cooperative to the Institute for Research Software’s Fellowship program](https://we-are-ols.org/posts/2026/07/21/ssi-cohort-training/). This cohort was tailored to this Fellowship program and it showed how flexible our programs can be while maintaining its core values and ideas. But the bright star of our program was the launch of [Seeds to System](https://we-are-ols.org/seeds-to-systems/), our new training program focused on sustainability of open projects. The first cohort is still running with 57 participants from 16 countries and is scheduled to graduate in February 2027\. This is the result of one of our research streams led by the brilliant Irene Ramos and Riva Quiroga, and it starts a new chapter in our history. We have also delivered three cohorts of [OSPARK (Open Science Promotion and Advocacy for Research Knowledge) in collaboration with the Digital Research Academy, with support from the OSCARS project,](https://oscars-project.eu/projects/ospark-bootcamp-open-science-promotion-and-advocacy-research-knowledge-bootcamp) helping more than 100 trainees to develop better communication plans for their open projects. This was also a very exciting development of another research stream, wonderfully steered by Bethan Iley (more about OSPARK research below).
+2026 brought a refreshing transformation to our training suite. We [concluded the Nebula program with two final cohorts and a total of 47 graduates and 71 participants only this year]({% _posts/2026-12-08-Nebula-wrapup.md %}), which required full-time dedication from our team from March to July, and which brought a sense of success and full-circle to our team. We have also delivered [a cohort of Open Seeds in collaboration with RCM Cooperative to the Institute for Research Software’s Fellowship program]({% link _posts/2026/07/21/ssi-cohort-training.md %}). This cohort was tailored to this Fellowship program and it showed how flexible our programs can be while maintaining its core values and ideas. But the bright star of our program was the launch of [Seeds to System]({% link seeds-to-systems/index.md %}), our new training program focused on sustainability of open projects. The first cohort is still running with 57 participants from 16 countries and is scheduled to graduate in February 2027\. This is the result of one of our research streams led by the brilliant Irene Ramos and Riva Quiroga, and it starts a new chapter in our history. We have also delivered three cohorts of [OSPARK (Open Science Promotion and Advocacy for Research Knowledge) in collaboration with the Digital Research Academy, with support from the OSCARS project,](https://oscars-project.eu/projects/ospark-bootcamp-open-science-promotion-and-advocacy-research-knowledge-bootcamp) helping more than 100 trainees to develop better communication plans for their open projects. This was also a very exciting development of another research stream, wonderfully steered by Bethan Iley (more about OSPARK research below).
 
 What I'm most proud of is the coordinated effort we constantly make to improve our training, always with transparency, a lot of conversations and documentation and with the participant in mind. I’m happy that we concluded Nebula and published a report about it, and that our training suite is expanding beyond projects set up to sustainability and communication, which I feel is a very important conversation the open community must have at all times. This is also evident in OSPARK’s iterative approach, in which feedback from one Bootcamp was used to adjust the next. I think this all shows that we have achieved a level of maturity that only makes OLS stronger.  
 
@@ -78,18 +94,18 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 *By Laura Carter, Fiscally Sponsored Community Manager*
 
-**What you worked on this year**: In 2026 we supported ongoing communities of research community managers and software engineers ([RCM Co-op](https://www.rcmcooperative.com/) and [RSE AUNZ](https://rse-aunz.org/)), but we have also expanded to welcome Incubation Fellows who are building open research communities. [You can read more about their stories in our blog](https://we-are-ols.org/open-incubator/fiscal-hosting/#related-posts)!
+**What you worked on this year**: In 2026 we supported ongoing communities of research community managers and software engineers ([RCM Co-op](https://www.rcmcooperative.com/) and [RSE AUNZ](https://rse-aunz.org/)), but we have also expanded to welcome Incubation Fellows who are building open research communities. [You can read more about their stories in our blog]({% link fiscal-hosting/index.md#former-fscs-and-incubator-fellows %})!
 
 **What you're proudest of**: Seeing rainbowR become its own independent organisation: looking forward to seeing more conferences and activities in future!
 
-**What you learned**: [During my first year in this position](https://we-are-ols.org/posts/2026/11/01/one-year-fsc-programme/), I learned that running a programme of fiscally sponsored projects can feel a bit like working in 3-4 early-stage startups at the same time. And there is always more documentation to do!
+**What you learned**: [During my first year in this position]({% link _posts/2026/11/01/one-year-fsc-programme.md %}), I learned that running a programme of fiscally sponsored projects can feel a bit like working in 3-4 early-stage startups at the same time. And there is always more documentation to do!
 
 **A moment that stuck with you:** When we made friends with a goat at OLS’s annual staff retreat. 
 
 ![A tan-and-white goat peers through a wire fence in a grassy farm enclosure.]({% link images/2026-12-15-ols-annual-report-2026-goat.jpg %})  
 *Dr. Goat being friendly. Credit: Gracielle Higino, 2026*
 
-**Next year:** I’m hoping to bring on board some more projects - for one-off events, transitioning to independent organisations, or long-running partnerships. If [that might be something you find useful]({% link open-incubator/index.md %}), email fsc@we-are-ols.org.
+**Next year:** I’m hoping to bring on board some more projects - for one-off events, transitioning to independent organisations, or long-running partnerships. If [that might be something you find useful]({% link open-incubator.md %}), email fsc@we-are-ols.org.
 
 ## Keeping OLS running
 
@@ -133,7 +149,7 @@ None of this would be possible without the people around OLS. Our thanks go to:
 
 ### What our community has to say
 
-What they are thankful for...
+**What they are thankful for...**
 
 > I have had the pleasure of meeting so many OLS community members in person this year, and it has been wonderful connecting, sharing laughter and exchanging knowledge. OLS is such a special community, and I am grateful to have been part of it for over five years.
 
@@ -141,7 +157,7 @@ What they are thankful for...
 
 > It's nice to know you all have my back even when life is tough. <3 thanks all. 
 
-What they are looking forward to in our community next year:
+**What they are looking forward to in our community next year:**
 
 > More funding, bigger ideas, and the resources to make things happen.
 
