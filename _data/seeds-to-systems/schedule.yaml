@@ -59,7 +59,7 @@ weeks:
       talks:
       - speakers:
         - Batool Almarzouq
-        slides: null
+        slides: https://zenodo.org/records/24752448
         other_resources: null
       - speakers:
         - Alexander Martínez
@@ -170,7 +170,7 @@ weeks:
       duration: 90 min
       notes: null
       title: Outreach and impact
-      recording: null
+      recording: https://www.youtube.com/watch?v=zx4kVq4piRY
       hosts: null
       expert: null
       syllabus: null
@@ -201,36 +201,44 @@ weeks:
       duration: 90 min
       notes: null
       title: Budgets
-      recording: null
+      recording: https://www.youtube.com/watch?v=TRGwd4IwI50
       hosts: null
       expert: null
       syllabus: null
       talks:
       - speakers:
         - Laura Carter
-        slides: null
+        slides: https://zenodo.org/records/24729433
         other_resources: null
       timezone_link: https://arewemeetingyet.com/2026-11-17/15:00/UTC/S2S-Session-9
       transcript: null
-      description: null
+      description: Laura Carter (OLS) looked at the costs involved in sustaining a
+        project or community, including those that often go unnoticed, and at how
+        to reflect them in a budget, from staff costs and overheads to working across
+        different currencies. She also discussed how a budget can help decide whether
+        a funding call is worth applying to.
     - date: '2026-11-19'
       session_number: 10
       time: '15:00'
       duration: 90 min
       notes: null
       title: Writing grant proposals
-      recording: null
+      recording: https://www.youtube.com/watch?v=qWCw7z-SOlA
       hosts: null
       expert: null
       syllabus: null
       talks:
       - speakers:
         - Riva Quiroga
-        slides: null
+        slides: https://zenodo.org/records/24786769
         other_resources: null
       timezone_link: https://arewemeetingyet.com/2026-11-19/15:00/UTC/S2S-Session-10
       transcript: null
-      description: null
+      description: We looked at how different funding calls ask about similar topics
+        in different ways, and practised identifying what a community needs to have
+        in place to answer them, from information that has not yet been gathered to
+        decisions that still need to be made, as a way to assess how ready it is to
+        apply for funding.
   '06':
     start: null
     calls:
@@ -240,37 +248,41 @@ weeks:
       duration: 90 min
       notes: null
       title: Recognising crontributors
-      recording: null
+      recording: https://www.youtube.com/watch?v=BGULmPcsi_o&list=PLBqmJR-7IM9c&index=2
       hosts: null
       expert: null
       syllabus: null
       talks:
       - speakers:
         - Angelique Trusler
-        slides: null
+        slides: https://zenodo.org/records/24551981
         other_resources: null
       - speakers:
         - Anna e só
-        slides: null
-        other_resources: null
-      - speakers:
         - Omotola E. Omotayo
-        slides: null
+        slides: https://zenodo.org/records/24545652
         other_resources: null
       - speakers:
         - Ana Carolina Marinho
-        slides: null
+        slides: https://zenodo.org/records/24537865
         other_resources: null
       timezone_link: https://arewemeetingyet.com/2026-11-24/15:00/UTC/S2S-Session-11
       transcript: null
-      description: null
+      description: Angelique Trusler ([The Carpentries](https://carpentries.org/))
+        explored how listening to volunteers about why they join, what helps them
+        stay and how they would like to be recognised can shape the way a community
+        supports them. In the panel that followed, Anna e só and Omotola E. Omotayo
+        ([Outreachy](https://www.outreachy.org/)) discussed what volunteers give to
+        a community and what they can gain in return. Ana Carolina Marinho ([FORRT](https://forrt.org/))
+        shared how FORRT records contributions while a project is underway, and how
+        what counts as recognition can differ from one community to another.
     - date: '2026-11-26'
       session_number: 12
       time: '15:00'
       duration: 90 min
       notes: null
       title: Wrap-up
-      recording: null
+      recording: https://www.youtube.com/watch?v=zzyveP5njTM
       hosts: null
       expert: null
       syllabus: null
@@ -278,11 +290,14 @@ weeks:
       - speakers:
         - Irene Ramos
         - Riva Quiroga
-        slides: null
+        slides: https://zenodo.org/records/24786949
         other_resources: null
       timezone_link: https://arewemeetingyet.com/2026-11-26/15:00/UTC/S2S-Session-12
       transcript: null
-      description: null
+      description: We looked back at the topics explored over the six weeks of cohort
+        sessions and reflected together on the themes that came up most often, such
+        as decision-making, measuring what matters and the role of funding. We also
+        looked ahead to the mentoring phase of the programme.
   '07':
     start: null
     calls:
