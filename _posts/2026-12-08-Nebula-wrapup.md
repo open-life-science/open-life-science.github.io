@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 'Wrapping up our Open Science star nursery programme Nebula'
+excerpt: 'In 2024 we started our journey to incubate new open science stars, by training emerging project leaders on the Open Science 101 course from NASA. As we wrap up this programme, we couldn't be happier with the results achieved, all the community created, and the many projects we helped to launch. The nebula has dispersed, but the stars it formed are shining in 37 countries.'
 authors:
 - graciellehigino
 image: https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=3546&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
@@ -98,7 +99,7 @@ Nebula was only possible because of the many people who gave their time, knowled
 
 **To [NASA's Transform to Open Science (TOPS)](https://science.nasa.gov/open-science/transform-to-open-science/) initiative**: thank you for funding Nebula and for your commitment to making open science more accessible and inclusive.
 
-**To the whole OLS team** and everyone behind the scenes: thank you for the countless hours spent on cohort management, communication, design and care. Special thanks to [Jilaga Nneoma](https://we-are-ols.org/people#jilaga) for the artwork that gave Nebula its look.
+**To the whole OLS team** and everyone behind the scenes: thank you for the countless hours spent on cohort management, communication, design and care. Special thanks to [Jilaga Nneoma]({% link people.md %}#jilaga)for the artwork that gave Nebula its look.
 
 Across six cohorts, 248 participants, 14 experts and facilitators came together from 38 countries. Every one of you helped shape Nebula, and we hope you carry a bit of its stardust with you.
 
