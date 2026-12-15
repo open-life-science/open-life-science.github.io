@@ -97,8 +97,8 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 **Next year:** OSPARK is wrapping up, so we’ll be trying to get our research published!
 
-<div class="columns is-centered is-variable is-6">
-<div class="column is-8 is-offset-2" markdown="1">
+<div class="columns is-variable is-6">
+<div class="column is-8" markdown="1">
 
 ## Open Incubator and Fiscal Sponsorship: supporting communities in the UK, Asia-Australia, Latin America and Africa
 
@@ -118,8 +118,8 @@ For next year, I hope we will continue to build on the foundations we laid out t
 
 </div>
 
-<div class="column is-2" markdown="1">
-![A tan-and-white goat peers through a wire fence in a grassy farm enclosure.]({% link images/2026-12-15-ols-annual-report-2026-goat.jpg %}){: style="width: 40%;"}  
+<div class="column" markdown="1">
+![A tan-and-white goat peers through a wire fence in a grassy farm enclosure.]({% link images/2026-12-15-ols-annual-report-2026-goat.jpg %}){: style="width: 60%;"}  
 *Dr. Goat being friendly. Credit: Gracielle Higino, 2026*
 
 </div>
