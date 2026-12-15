@@ -99,7 +99,7 @@ Nebula was only possible because of the many people who gave their time, knowled
 
 **To [NASA's Transform to Open Science (TOPS)](https://science.nasa.gov/open-science/transform-to-open-science/) initiative**: thank you for funding Nebula and for your commitment to making open science more accessible and inclusive.
 
-**To the whole OLS team** and everyone behind the scenes: thank you for the countless hours spent on cohort management, communication, design and care. Special thanks to [Jilaga Nneoma]({% link people.md %}#jilaga)for the artwork that gave Nebula its look.
+**To the whole OLS team** and everyone behind the scenes: thank you for the countless hours spent on cohort management, communication, design and care. Special thanks to [Jilaga Nneoma]({% link people.md %}#jilaga) for the artwork that gave Nebula its look.
 
 Across six cohorts, 248 participants, 14 experts and facilitators came together from 38 countries. Every one of you helped shape Nebula, and we hope you carry a bit of its stardust with you.
 
