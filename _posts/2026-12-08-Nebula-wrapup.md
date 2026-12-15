@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Wrapping up our Open Science star nursery programme Nebula'
-excerpt: 'In 2024 we started our journey to incubate new open science stars, by training emerging project leaders on the Open Science 101 course from NASA. As we wrap up this programme, we couldn't be happier with the results achieved, all the community created, and the many projects we helped to launch. The nebula has dispersed, but the stars it formed are shining in 37 countries.'
+excerpt: 'In 2024 we started our journey to incubate new open science stars. As we wrap up Nebula, we are very happy with the results achieved, all the community created, and the many projects we helped to launch.'
 authors:
 - graciellehigino
 image: https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=3546&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
